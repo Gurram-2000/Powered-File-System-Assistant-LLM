@@ -1,0 +1,59 @@
+JANE SMITH
+Data Scientist & ML Engineer
+jane.smith@email.com | (555) 234-5678 | GitHub.com/janesmith
+
+PROFESSIONAL SUMMARY
+Data scientist with 7+ years of experience in machine learning, data analysis, and AI.
+Expert in Python, R, and advanced analytics. Strong background in implementing ML models
+at scale and deriving business insights from complex datasets.
+
+TECHNICAL SKILLS
+Languages: Python, R, SQL, Java, Julia
+ML/AI: TensorFlow, PyTorch, Scikit-learn, XGBoost, Neural Networks
+Data Tools: Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter
+Cloud: AWS SageMaker, Google Cloud ML, Azure ML
+Big Data: Spark, Hadoop, Hive, PySpark
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Scientist - AI Solutions Corp (2021 - Present)
+- Developed machine learning models using Python and PyTorch
+- Implemented computer vision solution that improved accuracy by 25%
+- Led data science team of 5 people
+- Presented insights to C-level executives resulting in $2M+ business decisions
+
+Data Scientist - Analytics Labs (2018 - 2021)
+- Built predictive models using Python, scikit-learn, and XGBoost
+- Analyzed large datasets with PySpark to identify trends
+- Created data visualizations and dashboards using Tableau
+- Reduced customer churn by 15% through ML predictive models
+
+Junior Data Scientist - DataTech Startup (2016 - 2018)
+- Performed exploratory data analysis using Python and R
+- Developed recommendation algorithms
+- Collaborated with engineering team to deploy ML models
+
+EDUCATION
+M.S. in Machine Learning - Tech University (2016)
+B.S. in Statistics - Tech University (2015)
+GPA: 3.9/4.0
+
+CERTIFICATIONS
+- Google Cloud Professional Data Engineer (2022)
+- AWS Certified Machine Learning Specialty (2021)
+- Tableau Desktop Specialist (2020)
+
+PUBLICATIONS & PROJECTS
+Machine Learning for Time Series: Published research on LSTM networks for time series prediction
+in IEEE conference with 200+ citations.
+
+Fraud Detection System: Developed Python-based fraud detection system using ensemble methods,
+detecting 95% of fraudulent transactions.
+
+Natural Language Processing: Built NLP model using BERT and Python transformers library for
+sentiment analysis with 92% accuracy.
+
+TECHNICAL ACHIEVEMENTS
+- Python expert with 10,000+ lines of production code
+- Built data pipelines processing 100M+ records daily
+- Mentored 5+ junior data scientists

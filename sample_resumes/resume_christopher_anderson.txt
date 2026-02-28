@@ -1,0 +1,39 @@
+CHRISTOPHER ANDERSON
+Backend Engineer - Java/Python Specialist
+christopher.anderson@email.com | (555) 789-0123 | GitHub.com/canderson
+
+PROFESSIONAL SUMMARY
+Backend engineer with 8+ years of experience building scalable server-side applications.
+Expertise in Java, Python, and distributed systems architecture.
+
+TECHNICAL SKILLS
+Languages: Java, Python, Go, SQL
+Frameworks: Spring Boot, Django, FastAPI
+Databases: PostgreSQL, MySQL, MongoDB, Cassandra
+Message Queues: RabbitMQ, Kafka, AWS SQS
+Containerization: Docker, Kubernetes
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer - BigData Systems (2021 - Present)
+- Designed and implemented microservices using Spring Boot and Python FastAPI
+- Optimized database queries reducing response time by 80%
+- Managed Kafka clusters processing 1M+ messages per second
+
+Backend Engineer - PaymentTech (2018 - 2021)
+- Developed payment processing system in Java and Python
+- Built REST APIs serving 10M+ daily requests
+- Implemented caching strategies with Redis
+
+EDUCATION
+B.S. Computer Science - Tech University (2015)
+
+CERTIFICATIONS
+- AWS Developer Associate (2022)
+- Kafka Developer (2021)
+- Java Programmer Certification (2020)
+
+EXPERTISE
+Python: 5+ years building microservices and data processing pipelines
+Java: 8+ years developing enterprise applications
+Distributed Systems: Expert in designing scalable architectures

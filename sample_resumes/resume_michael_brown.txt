@@ -1,0 +1,33 @@
+MICHAEL BROWN
+QA Engineer & Test Automation Specialist
+michael.brown@email.com | (555) 567-8901 | GitHub.com/michaelbrown
+
+PROFESSIONAL SUMMARY
+QA Engineer with 5+ years of experience in test automation, performance testing, and quality assurance.
+Strong expertise in Python, Selenium, and various testing frameworks.
+
+TECHNICAL SKILLS
+Test Automation: Selenium, Cypress, Playwright
+Languages: Python, JavaScript, Java
+Tools: TestNG, JUnit, Pytest, Postman, Jira
+Performance Testing: JMeter, LoadRunner
+CI/CD: Jenkins, GitHub Actions
+
+PROFESSIONAL EXPERIENCE
+
+Senior QA Engineer - Software Testing Inc. (2021 - Present)
+- Developed Python test automation framework used by 20+ testers
+- Automated API testing with Postman and Python requests library
+- Reduced manual testing time by 60% through automation
+
+QA Engineer - Quality Systems (2019 - 2021)
+- Created automated test suites using Selenium and Python
+- Performed performance testing with JMeter
+- Identified and documented 100+ critical bugs
+
+EDUCATION
+B.S. Computer Science - University (2019)
+
+CERTIFICATIONS
+- ISTQB Certified Tester (2021)
+- Selenium WebDriver Certification (2020)

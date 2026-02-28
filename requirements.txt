@@ -1,0 +1,23 @@
+# Core Dependencies
+python-dotenv==1.0.0
+
+# LLM Providers (choose one or both)
+openai==1.5.0
+anthropic==0.7.0
+
+# File Processing
+PyPDF2==3.0.1
+python-docx==0.8.11
+
+# Data Processing & Utilities
+requests==2.31.0
+pandas==2.1.0
+
+# Development & Testing
+pytest==7.4.0
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.0
+
+# Optional: For better terminal output
+rich==13.7.0
