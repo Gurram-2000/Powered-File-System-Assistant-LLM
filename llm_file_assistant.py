@@ -144,7 +144,7 @@ class LLMFileAssistant:
         """
         self.provider = provider.lower()
         self.model = model
-        self.api_key = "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"
+        self.api_key = "secretkey"
         self.client = None
         self.conversation_history = []
         
