@@ -1,0 +1,39 @@
+AMANDA MARTINEZ
+Security Engineer & Cybersecurity Specialist
+amanda.martinez@email.com | (555) 890-1234 | Security Blog: cyberinsights.com
+
+PROFESSIONAL SUMMARY
+Security engineer with 6+ years of experience in cybersecurity, vulnerability assessment, and
+secure architecture design. Expert in Python-based security tools and vulnerability management.
+
+TECHNICAL SKILLS
+Languages: Python, C, PowerShell, Bash
+Security Tools: Burp Suite, OWASP, Metasploit, Wireshark
+Cloud Security: AWS Security, Azure Security, GCP Security
+Encryption: SSL/TLS, OAuth, JWT, PKI
+Compliance: GDPR, HIPAA, SOC 2, ISO 27001
+
+PROFESSIONAL EXPERIENCE
+
+Senior Security Engineer - CyberDefense Corp (2021 - Present)
+- Developed Python-based security scanning tools
+- Conducted penetration testing for Fortune 500 companies
+- Implemented cloud security best practices on AWS
+
+Security Engineer - InfoSec Solutions (2018 - 2021)
+- Managed vulnerability assessment programs
+- Developed Python scripts for automated security scanning
+- Reduced security incidents by 70% through proactive measures
+
+EDUCATION
+B.S. Cybersecurity - University (2017)
+
+CERTIFICATIONS
+- Certified Ethical Hacker (CEH) (2022)
+- Security+
+- Python for Cybersecurity Specialist (2021)
+
+EXPERTISE
+Python Security Tools: Built 10+ Python-based security assessment tools
+Vulnerability Management: Expert in identifying and remediating security issues
+Cloud Security: Implemented security frameworks for major cloud platforms

@@ -1,0 +1,24 @@
+SARAH WILLIAMS
+Full Stack Developer
+sarah.williams@email.com | (555) 456-7890 | Portfolio: sarahdev.com
+
+PROFESSIONAL EXPERIENCE
+
+Full Stack Developer - Digital Agency Pro (2020 - Present)
+- Developed responsive web applications using React and Node.js
+- Built REST APIs using Python Flask and Express.js
+- Worked with MongoDB and PostgreSQL databases
+- Implemented modern CSS frameworks (Tailwind, Bootstrap)
+
+TECHNICAL SKILLS
+Frontend: React, Vue.js, HTML5, CSS3, JavaScript, TypeScript
+Backend: Node.js, Python (Flask, Django), Java
+Databases: MongoDB, PostgreSQL, MySQL
+Tools: Git, Webpack, Docker, VS Code
+
+EDUCATION
+B.S. Computer Science - University (2020)
+
+CERTIFICATIONS
+- React Developer Certification (2022)
+- AWS Cloud Practitioner (2023)

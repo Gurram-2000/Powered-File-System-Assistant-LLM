@@ -1,0 +1,34 @@
+KEVIN TAYLOR
+Solutions Architect - Enterprise Systems
+kevin.taylor@email.com | (555) 901-2345 | LinkedIN: /in/kevintaylor
+
+PROFESSIONAL SUMMARY
+Solutions architect with 9+ years designing enterprise systems. Expert in distributed systems,
+microservices, and enterprise integration patterns. Strong foundation in Python and Java.
+
+TECHNICAL SKILLS
+Architecture: Microservices, Event-Driven, SOA, CQRS
+Languages: Java, Python, C#, SQL
+Cloud: AWS, Azure, GCP
+Messaging: Kafka, RabbitMQ, ActiveMQ
+Enterprise Tools: SAP, Salesforce, ERP systems
+
+PROFESSIONAL EXPERIENCE
+
+Solutions Architect - Enterprise Tech Solutions (2021 - Present)
+- Architected microservices solutions using Python and Java
+- Designed event-driven systems with Kafka
+- Led technical teams on multi-million dollar projects
+
+Senior Architect - Global Systems Inc. (2018 - 2021)
+- Designed enterprise integration solutions
+- Mentored architects and senior engineers
+- Python expertise in building enterprise tools
+
+EDUCATION
+M.S. Computer Science - Tech University (2015)
+B.S. Computer Science - Tech University (2013)
+
+CERTIFICATIONS
+- AWS Solutions Architect Professional (2023)
+- Enterprise Architect Certification (2022)

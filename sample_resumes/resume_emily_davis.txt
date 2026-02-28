@@ -1,0 +1,28 @@
+EMILY DAVIS
+Product Manager & Solutions Architect
+emily.davis@email.com | (555) 678-9012 | LinkedIn.com/in/emilydavis
+
+PROFESSIONAL SUMMARY
+Results-driven Product Manager with 7+ years of experience in enterprise software solutions.
+Strong technical background with expertise in system architecture and cross-functional leadership.
+
+TECHNICAL SKILLS
+Methodologies: Agile, Scrum, Kanban
+Technical Knowledge: Cloud Architecture, Microservices, APIs
+Tools: JIRA, Confluence, Figma, SQL
+Languages: Python (basic), JavaScript (basic)
+
+PROFESSIONAL EXPERIENCE
+
+Product Manager - Enterprise Solutions Corp (2022 - Present)
+- Led product strategy resulting in 150% revenue growth
+- Managed cross-functional teams of engineers and designers
+
+Senior Product Manager - Tech Products Inc. (2019 - 2022)
+- Oversaw product development lifecycle for 5+ products
+- Collaborated with engineering to design REST APIs
+- Implemented Python scripts for product analytics
+
+EDUCATION
+MBA - Business University (2019)
+B.S. Business Administration - University (2015)

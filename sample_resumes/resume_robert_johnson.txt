@@ -1,0 +1,58 @@
+ROBERT JOHNSON
+DevOps & Cloud Engineer
+robert.johnson@email.com | (555) 345-6789 | LinkedIn.com/in/robertjohnson
+
+PROFESSIONAL SUMMARY
+DevOps engineer with 6+ years of experience in cloud infrastructure, CI/CD, and system automation.
+Expert in AWS, Kubernetes, and Infrastructure as Code. Specialized in designing and implementing
+scalable, reliable cloud environments.
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS (EC2, S3, Lambda, RDS), Google Cloud, Azure
+Container & Orchestration: Docker, Kubernetes, Docker Compose, Helm
+Infrastructure as Code: Terraform, CloudFormation, Ansible
+CI/CD Tools: Jenkins, GitLab CI, GitHub Actions, CircleCI
+Scripting: Python, Bash, PowerShell
+Monitoring: Prometheus, Grafana, ELK Stack, DataDog
+
+PROFESSIONAL EXPERIENCE
+
+Senior DevOps Engineer - CloudTech Solutions (2020 - Present)
+- Architected and deployed Kubernetes clusters on AWS serving 50M+ daily requests
+- Implemented Infrastructure as Code using Terraform managing 200+ AWS resources
+- Reduced deployment time from 2 hours to 10 minutes through CI/CD automation
+- Led infrastructure migration saving $500K annually in cloud costs
+
+DevOps Engineer - Enterprise Systems (2018 - 2020)
+- Managed AWS infrastructure including EC2, RDS, and S3 services
+- Developed Python scripts for infrastructure automation and monitoring
+- Implemented Docker containerization reducing deployment time by 70%
+- Set up comprehensive monitoring with Prometheus and Grafana
+
+System Administrator - IT Services Inc. (2016 - 2018)
+- Managed Linux and Windows servers
+- Implemented backup and disaster recovery solutions
+- Automated routine tasks using Bash scripts
+
+EDUCATION
+B.S. in Information Technology - University (2016)
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+- AWS Solutions Architect Professional (2023)
+- Certified Kubernetes Administrator (CKA) (2022)
+- AWS Solutions Architect Associate (2021)
+- Terraform Associate (2021)
+
+TECHNICAL ACHIEVEMENTS
+- Designed infrastructure handling 100K+ concurrent connections
+- Reduced system downtime from 2% to 0.01% through infrastructure improvements
+- Automated deployment process with Jenkins and GitLab CI
+- Python expertise in infrastructure automation scripts
+
+PROJECTS
+Container Migration Project: Led migration of 50+ applications to Kubernetes, improving
+resource utilization and reducing infrastructure costs.
+
+Cloud Cost Optimization: Implemented infrastructure optimization strategies using Python
+scripts to analyze usage patterns, reducing monthly cloud spend by 40%.
